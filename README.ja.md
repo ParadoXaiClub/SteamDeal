@@ -1,4 +1,4 @@
-# Steam Price Intelligence
+# SteamDeal
 
 [中文](README.md) | **日本語** | [English](README.en.md)
 
@@ -9,8 +9,8 @@ Steam の価格をローカルで調べるツールです。ゲーム名や AppI
 Python 3.10 以降が必要です。外部 Python パッケージのインストールは不要です。
 
 ```bash
-git clone https://github.com/ParadoXaiClub/steam-price-intelligence.git
-cd steam-price-intelligence
+git clone https://github.com/ParadoXaiClub/SteamDeal.git
+cd SteamDeal
 python3 app.py
 ```
 

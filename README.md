@@ -1,4 +1,4 @@
-# Steam Price Intelligence
+# SteamDeal
 
 **中文** | [日本語](README.ja.md) | [English](README.en.md)
 
@@ -9,8 +9,8 @@
 需要 Python 3.10+，不需要安装第三方 Python 包：
 
 ```bash
-git clone https://github.com/ParadoXaiClub/steam-price-intelligence.git
-cd steam-price-intelligence
+git clone https://github.com/ParadoXaiClub/SteamDeal.git
+cd SteamDeal
 python3 app.py
 ```
 

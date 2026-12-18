@@ -1,4 +1,4 @@
-# Steam Price Intelligence
+# SteamDeal
 
 [中文](README.md) | [日本語](README.ja.md) | **English**
 
@@ -9,8 +9,8 @@ A locally run Steam price tool. Search games by name or AppID, compare current p
 Requires Python 3.10 or later; no third-party Python packages are needed.
 
 ```bash
-git clone https://github.com/ParadoXaiClub/steam-price-intelligence.git
-cd steam-price-intelligence
+git clone https://github.com/ParadoXaiClub/SteamDeal.git
+cd SteamDeal
 python3 app.py
 ```
 

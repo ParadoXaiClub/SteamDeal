@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve Steam Price Intelligence. Issues and pull requests are welcome in Chinese, Japanese, or English.
+Thank you for helping improve SteamDeal. Issues and pull requests are welcome in Chinese, Japanese, or English.
 
 1. For a significant change, open an issue first to discuss the goal and approach.
 2. Fork the repository and create a branch for your change.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Steam Price Intelligence: local-first Steam prices and observed history."""
+"""SteamDeal: local-first Steam prices and observed history."""
 import csv
 import io
 import json
@@ -53,7 +53,7 @@ def request_json(url):
         delay = 0.35 - (time.monotonic() - _last_request)
         if delay > 0: time.sleep(delay)
         _last_request = time.monotonic()
-    req = urllib.request.Request(url, headers={'User-Agent':'SteamPriceIntelligence/1.0 (local personal price research)', 'Accept':'application/json'})
+    req = urllib.request.Request(url, headers={'User-Agent':'SteamDeal/1.0 (local personal price research)', 'Accept':'application/json'})
     with urllib.request.urlopen(req, timeout=15) as response:
         result = response.headers.get('X-EResult')
         if result == '15':
@@ -237,5 +237,5 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError,TypeError,json.JSONDecodeError) as e: self.respond(400,{'error':str(e)})
 
 if __name__=='__main__':
-    init_db(); print(f'Steam Price Intelligence: http://{HOST}:{PORT}',flush=True)
+    init_db(); print(f'SteamDeal: http://{HOST}:{PORT}',flush=True)
     ThreadingHTTPServer((HOST,PORT),Handler).serve_forever()
