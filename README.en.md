@@ -31,3 +31,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 This is an independent project and is not affiliated with Valve, Steam, or SteamDB.
+
+## License and contributing
+
+This project is licensed under the [MIT License](LICENSE). See the [contributing guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md).

@@ -31,3 +31,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 本プロジェクトは独立したツールであり、Valve、Steam、SteamDB の公式サービスではありません。
+
+## ライセンスと貢献
+
+本プロジェクトは [MIT ライセンス](LICENSE) で公開されています。[貢献ガイド](CONTRIBUTING.md)、[行動規範](CODE_OF_CONDUCT.md)、[セキュリティ報告方法](SECURITY.md)もご確認ください。

@@ -1,0 +1,21 @@
+name: Bug report / 错误报告 / 不具合報告
+description: Report a reproducible problem.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and relevant output
+      description: Include operating system and Python version. Do not include passwords, API keys, cookies, or private data.
